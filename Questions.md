@@ -1,1 +1,1 @@
-* Is WebAssembly a suitable option to outsource server load to the client?
+* Is **WebAssembly** a suitable option to outsource server load to the client? Would ensure that the disruption of the user workflow is as small as possible when features are toggled off.
