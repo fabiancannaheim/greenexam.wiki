@@ -1,0 +1,1 @@
+* Is WebAssembly a suitable option to outsource server load to the client?
