@@ -4,7 +4,7 @@ This page keeps a record on all potential features identified to toggle based on
 | Feature                   | Description                                                                                                  | Type     | Alternative     |
 |---------------------------|--------------------------------------------------------------------------------------------------------------|----------|-----------------|
 | Real-time Code Execution  | Executes code as it’s written, providing immediate feedback on errors or successful compilation. 	 	   | Binary   | On-Demand       |
-| On-Demand Code Execution  | Executes code as it's requested by the client via explicit request			. 	 	   | Binary   | Timeout         |
+| On-Demand Code Execution  | Executes code via explicit request of the client.			 	 	   			   | Binary   | Timeout         |
 | Compilation regulation    | Compiles code with different regulation levels; only for compiled languages				   | Spectrum | Smaller amount  |
 | Autocompletion            | Creates suggestions for code based on current editor content   						   | Binary   | Client          |
 | Error Checking            | Identifies and highlights syntax or logical errors in the code as students type.                             | Spectrum | Client          |
