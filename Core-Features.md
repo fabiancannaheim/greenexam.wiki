@@ -48,3 +48,8 @@ For C, one can leverage the options of the Gnu Compiler GCC:
 </ul>
 
 One has to test the overall combined compilation and execution time to be able to order these options regarding resource consumption. Then we are able to create a spectrum of options and to switch from one option to the other based on overall system load.
+
+#### For Python
+
+In case there are no options to regulate compilation or interpretation of the code, like with python, we can switch to a method of last resort: 
+Simply limiting the amount of resources the docker container responsible for executing the code is allowed to use. In this case, we simply adjust the command for spawning the docker container process.
