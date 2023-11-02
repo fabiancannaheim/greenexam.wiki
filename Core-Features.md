@@ -12,7 +12,7 @@ This page keeps a record on all potential features identified to toggle based on
 | Non-Essential Widgets     | Toggles widgets like calculators or additional tools that are not core to the IDE’s functionality.           | Binary   | Dynamic      |
 | Data Polling              | Adjusts the frequency at which the IDE checks for updates or new data.                                       | Spectrum | Dynamic      |
 
-#### Compilation regulation
+### Compilation regulation
 
 To show this option we take the C language as example. The Gnu Compiler GCC offers several compile options that can affect optimization and resource usage. Here are some common options:
 
