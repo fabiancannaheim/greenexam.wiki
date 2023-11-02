@@ -10,6 +10,3 @@ This page keeps a record on all potential features identified to toggle based on
 | Auto-Formatting           | Automatically formats written code according to predefined style guidelines.                                | Binary   | Dynamic      |
 | Non-Essential Widgets     | Toggles widgets like calculators or additional tools that are not core to the IDE’s functionality.           | Binary   | Dynamic      |
 | Data Polling              | Adjusts the frequency at which the IDE checks for updates or new data.                                      | Spectrum | Dynamic      |
-
-| Non-Essential Widgets     | Toggles widgets like calculators or additional tools that are not core to the IDE’s functionality.           | Binary   | Dynamic      | Compute/Memory    | Low      |
-| Data Polling              | Adjusts the frequency at which the IDE checks for updates or new data.                                      | Spectrum | Dynamic      | Network-Intensive | Moderate |
