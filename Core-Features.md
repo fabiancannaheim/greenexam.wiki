@@ -12,3 +12,19 @@ This page keeps a record on all potential features identified to toggle based on
 | Non-Essential Widgets     | Toggles widgets like calculators or additional tools that are not core to the IDE’s functionality.           | Binary   | Dynamic      |
 | Data Polling              | Adjusts the frequency at which the IDE checks for updates or new data.                                       | Spectrum | Dynamic      |
 
+#### Compilation regulation
+
+To show this option we take the C language as example. The Gnu Compiler GCC offers several compile options that can affect optimization and resource usage. Here are some common options:
+
+-O0: No optimization (fastest compilation time, highest resource usage at runtime).
+-O1: Moderate optimization (balance between compilation time and runtime performance).
+-O2: More optimization (recommended for production builds, a good balance of optimization and resource usage).
+-O3: Maximum optimization (longest compilation time, can improve or sometimes degrade runtime performance).
+-Os: Optimize for size (minimizes executable size, can be useful for resource-constrained environments).
+-Ofast: Disregards strict standards compliance, focuses on speed (can lead to faster code, but with potential side effects).
+
+- Higher optimization levels (-O2, -O3, -Ofast) generally consume more CPU and memory during compilation but can result in faster executing code.
+- Lower optimization levels (-O0, -O1) are quicker to compile but may lead to less efficient runtime performance.
+- Optimization for size (-Os) is a good compromise when executable size is a concern.
+
+One has to test the overall combined compilation and execution time to be able to order these options regarding resource consumption. Then we are able to create a spectrum of options and to switch from one option to the other based on overall system load.
