@@ -5,7 +5,7 @@ This page keeps a record on all potential features identified to toggle based on
 |---------------------------|--------------------------------------------------------------------------------------------------------------|----------|-----------------|
 | Real-time Code Execution  | Executes code as it’s written, providing immediate feedback on errors or successful compilation. 	 	   | Binary   | On-Demand       |
 | On-Demand Code Execution  | Executes code via explicit request of the client.			 	 	   			   | Binary   | Timeout         |
-| Compilation regulation    | Compiles code with different regulation levels; only for compiled languages				   | Spectrum | Smaller amount  |
+| Language regulation       | Compiles and/or executes code with different regulation levels           				   	   | Spectrum | Smaller amount  |
 | Autocompletion            | Creates suggestions for code based on current editor content   						   | Binary   | Client          |
 | Error Checking            | Identifies and highlights syntax or logical errors in the code as students type.                             | Spectrum | Client          |
 | Code Analysis             | Performs deeper analysis of code for optimization, potential vulnerabilities, or code smells.                | Binary   | Client          |
@@ -15,7 +15,22 @@ This page keeps a record on all potential features identified to toggle based on
 
 ### Compilation regulation
 
-To show this option we take the C language as example. The Gnu Compiler GCC offers several compile options that can affect optimization and resource usage. Here are some common options:
+#### For Java
+
+In the case of java, one has several options to control the resource consumption of incoming programs:
+
+<ul>
+ <li>Heap Size: -Xmx and -Xms to adjust the maximum and initial heap size. Can be reduced under high load</li>
+ <li>Garbage Collector: Choice of different garbage collectors based on workload (e.g., G1GC, ParallelGC) --> -XX:+UseG1GC or similar flags</li>
+ <li>JIT Compiler Controls: -XX:CICompilerCount= to limit the number of JIT compiler threads</li>
+ <li>Thread Stack Size: Adjust with -Xss to control thread stack size</li>
+ <li>Disable JIT Compilation: Under extreme load, -Djava.compiler=NONE to disable JIT compilation</li>
+ <li>Logging and Monitoring: -XX:+PrintGCDetails or -XX:+PrintCompilation for more insights, but can add overhead</li>
+</ul>
+
+#### For C
+
+For C, one can leverage the options of the Gnu Compiler GCC:
 
 <ul>
  <li>O0: No optimization (fastest compilation time, highest resource usage at runtime)</li>
