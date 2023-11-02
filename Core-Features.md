@@ -13,7 +13,7 @@ This page keeps a record on all potential features identified to toggle based on
 | Data Polling              | Adjusts the frequency at which the IDE checks for updates or new data.                                       | Spectrum | Lower frequency |
 | Non-Essential Widgets     | Toggles widgets like calculators or additional tools that are not core to the IDE’s functionality.           | Binary   | None            |
 
-### Compilation regulation
+### Language regulation
 
 #### For Java
 
